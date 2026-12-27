@@ -1,4 +1,5 @@
 """Locate a local Steam library without account data or Steam APIs."""
+
 import os
 import re
 from pathlib import Path
@@ -14,6 +15,7 @@ def candidates():
     if os.name != "nt":
         return
     import winreg
+
     roots = [Path(os.environ.get("ProgramFiles(x86)", ".")) / "Steam"]
     try:
         with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Software\Valve\Steam") as key:
@@ -29,7 +31,7 @@ def candidates():
 
 
 def locate(game=None):
-    for root in ([Path(game)] if game else candidates()):
+    for root in [Path(game)] if game else candidates():
         path = root / RELATIVE
         if path.is_file():
             return path.resolve()

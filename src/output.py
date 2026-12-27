@@ -1,6 +1,7 @@
-from pathlib import Path
 import hashlib
 import json
+from pathlib import Path
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -14,7 +15,8 @@ def emit(outputs, reference=False):
         expected = json.loads((ROOT / "tests/reference.json").read_text("utf-8"))
         if hashes != expected:
             raise ValueError(
-                "Output differs from the campaign build. Check inputs and configuration.")
+                "Output differs from the campaign build. Check inputs and configuration."
+            )
     target.mkdir(exist_ok=True)
     for name, data in outputs.items():
         dest = target / name
@@ -25,5 +27,5 @@ def emit(outputs, reference=False):
             stream.write(data)
         tmp.replace(dest)
         if dest.read_bytes() != data:
-            raise IOError(name)
+            raise OSError(name)
         print(hashes[name], name)
