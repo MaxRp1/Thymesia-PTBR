@@ -1,13 +1,13 @@
-# Distribution scope / Escopo de distribuição
+# Escopo da licença / License scope
 
-**PT-BR** — A licença do código próprio está em análise. Até a escolha, não há concessão geral de permissão para redistribuição neste repositório. Uma licença do código não concede direitos sobre o jogo, seus textos, traduções derivadas, fontes, marcas, binários ou pacotes gerados. Não inclua esses materiais sem verificar as permissões dos titulares. Construir localmente evita anexar conteúdo do jogo ao repositório. Isso por si só não resolve os termos aplicáveis a modificações ou à distribuição de resultados.
+## Português
 
-**EN** — No code license has been selected. No general redistribution permission is granted here. A future code license would not cover the game, its text, derivative translations, fonts, trademarks, binaries or generated packages. Verify authorization before sharing those materials. Building locally keeps original content out of this repository. Review applicable modding and distribution terms separately.
+A [licença MIT](../LICENSE) abrange o código e a documentação próprios que os autores têm direito de licenciar. Mantenha os avisos de autoria e a licença ao redistribuir o software ou partes substanciais.
 
-## Options under consideration / Alternativas
+Os direitos sobre Thymesia, marcas, textos, traduções da campanha, fontes, Blueprints, executáveis e outros recursos do jogo permanecem com seus respectivos titulares. A licença deste projeto não concede permissão para distribuir esses materiais ou os pacotes de jogo gerados. Use sua própria cópia do jogo e confira as permissões aplicáveis antes de compartilhar qualquer resultado.
 
-- [MIT](https://choosealicense.com/licenses/mit/) — permissive reuse with notices retained / reutilização permissiva com preservação dos avisos.
-- [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) — copyleft and corresponding source obligations for covered distributions / copyleft e obrigações de código-fonte em distribuições abrangidas.
-- [No license yet / Sem licença por enquanto](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) — public visibility is distinct from an open source grant / visibilidade pública e licença aberta são decisões separadas.
+## English
 
-The choice applies only to work the author can license. Keep proprietary inputs and all generated game packages private pending rights review. This note is not a license.
+The [MIT license](../LICENSE) covers the original code and documentation the authors have the right to license. Keep the copyright and permission notices when distributing copies or substantial portions of the software.
+
+The respective owners retain the rights to Thymesia, trademarks, game text, campaign translations, fonts, Blueprints, executables and other game resources. This project grants no permission to distribute those materials or generated game packages. Use your own copy of the game and check the applicable permissions before sharing any output.

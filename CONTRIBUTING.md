@@ -6,4 +6,4 @@
 4. Se tiver entradas autorizadas, faça o teste local descrito no README. Informe ambiente, resultado e se o resultado chegou a ser testado em jogo.
 5. Revise `git diff --cached`. Nunca anexe catálogos, PAKs, saves, logs brutos, identificadores, tokens ou caminhos pessoais.
 
-Descreva a motivação e como reproduzir o problema. Informe o uso de IA e a revisão humana. Enquanto a licença estiver pendente, discuta os termos com o mantenedor antes de enviar código. Compartilhe apenas trabalho que tenha direito de disponibilizar.
+Descreva a motivação e como reproduzir o problema. Informe o uso de IA e a revisão humana. As contribuições de código próprio seguem a [licença MIT](LICENSE). Compartilhe apenas trabalho que tenha direito de disponibilizar.

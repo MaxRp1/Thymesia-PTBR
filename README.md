@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/) [![Windows](https://img.shields.io/badge/Windows-x64-0078D4)](docs/architecture.md) [![UE](https://img.shields.io/badge/UE-4.27-343434)](docs/architecture.md) [![Tests](https://img.shields.io/badge/tests-unittest-277A55)](.github/workflows/test.yml)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/) [![Windows](https://img.shields.io/badge/Windows-x64-0078D4)](docs/architecture.md) [![UE](https://img.shields.io/badge/UE-4.27-343434)](docs/architecture.md) [![Testes](https://github.com/MaxRp1/Thymesia-PTBR/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MaxRp1/Thymesia-PTBR/actions/workflows/test.yml)
 
 Ferramentas em Python para construir e verificar uma localização de **Thymesia em português brasileiro** a partir de uma instalação local. A motivação foi jogar a campanha em português sem perder os ícones de controle, os valores das habilidades ou a formatação dos menus.
 
@@ -41,4 +41,4 @@ Leia [a arquitetura](docs/architecture.md), [o guia de contribuição](CONTRIBUT
 
 ## Créditos
 
-Projeto independente do mantenedor, com assistência do OpenAI Codex na análise, programação, tradução, revisão e documentação. O mantenedor dirigiu o trabalho e testou o jogo. Thymesia é um jogo da OverBorder Studio, publicado pela Team17. Este projeto não é oficial nem endossado pelos titulares. Nenhuma licença definitiva foi escolhida.
+Projeto independente do mantenedor, com assistência do OpenAI Codex na análise, programação, tradução, revisão e documentação. O mantenedor dirigiu o trabalho e testou o jogo. Thymesia é um jogo da OverBorder Studio, publicado pela Team17. Este projeto não é oficial nem endossado pelos titulares. O código próprio segue a [licença MIT](LICENSE).
