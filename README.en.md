@@ -2,7 +2,7 @@
 
 [Português brasileiro](README.md)
 
-[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/) [![Windows](https://img.shields.io/badge/Windows-x64-0078D4)](docs/architecture.md) [![UE](https://img.shields.io/badge/UE-4.27-343434)](docs/architecture.md) [![Tests](https://img.shields.io/badge/tests-unittest-277A55)](.github/workflows/test.yml)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/) [![Windows](https://img.shields.io/badge/Windows-x64-0078D4)](docs/architecture.md) [![UE](https://img.shields.io/badge/UE-4.27-343434)](docs/architecture.md) [![Tests](https://github.com/MaxRp1/Thymesia-PTBR/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MaxRp1/Thymesia-PTBR/actions/workflows/test.yml)
 
 Python tools for building and verifying a **Brazilian Portuguese localization of Thymesia** from an installed copy. The goal was to play the campaign in Portuguese while preserving prompts, skill values and layout markup.
 
@@ -41,4 +41,4 @@ See [architecture](docs/architecture.md), [contributing](CONTRIBUTING.md), [chan
 
 ## Credits
 
-An independent maintainer project. OpenAI Codex assisted with analysis, programming, translation, review and documentation. The maintainer directed the work and performed gameplay tests. Thymesia was developed by OverBorder Studio and published by Team17. This project is unofficial and has no endorsement from the rights holders. No final license has been selected.
+An independent maintainer project. OpenAI Codex assisted with analysis, programming, translation, review and documentation. The maintainer directed the work and performed gameplay tests. Thymesia was developed by OverBorder Studio and published by Team17. This project is unofficial and has no endorsement from the rights holders. Original code is available under the [MIT license](LICENSE).
